@@ -1,4 +1,15 @@
 # Sensebase Instagram calendar. Schema and rules: PLAYBOOK.md
 # One entry per post under `posts:`, oldest first. Keep this file valid YAML.
 timezone: Asia/Jerusalem
-posts: []
+posts:
+  - id: 2026-12-29-carousel-nvda
+    publish_at: 2026-12-29T19:00+02:00
+    format: carousel
+    ticker: NVDA
+    campaign: 2
+    hook: "You can be right about the company. And wrong about the stock."
+    angle: "Strong data center growth; how much of it is already in the price? Valuation scenarios on Sensebase, with assumptions stated."
+    funnel: awareness
+    status: planned
+    notes: "Process test post: one carousel only, run the full pipeline before planning more. Needs from Adi: a different photo for every slide, plus the NVIDIA logo, in posts/2026-12-29-carousel-nvda/assets/. Must be ready 48h before publish_at (by 2026-12-27T19:00+02:00)."
+    published_url: ""
