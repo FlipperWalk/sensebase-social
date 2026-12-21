@@ -14,9 +14,10 @@ Read this file before every change. If a request from Adi conflicts with this fi
 PLAYBOOK.md          this contract
 calendar.yaml        the schedule, one entry per post; the only source of truth for status
 reports/YYYY-Www.md  Muse's weekly performance note
+logos/<TICKER>.svg   official company logos (or .png), saved once and reused
 posts/<id>/          everything for one post
-  assets/            photos and company logo from Adi
-  assets-needed.md   what Claude still needs (written when status is needs_assets)
+  assets/            photos for this post, named by slide number: 01.jpg, 02.jpg ...
+  assets-needed.md   slide plan and photo list (written by Claude with status needs_assets)
   slide-01.png ...   carousel or post images, in order, 1080x1350
   reel.mp4           reel video, 1080x1920, 30 fps
   cover.png          reel cover frame
@@ -54,9 +55,9 @@ posts/<id>/          everything for one post
 
 ## Who edits what
 
-- **Muse** creates entries and edits `publish_at`, `format`, `ticker`, `campaign`, `hook`, `angle`, `funnel`. Muse sets `published`, `skipped` and `changes`, fills `published_url`, and writes `reports/`. Muse only reads `posts/`.
+- **Muse** creates entries and edits `publish_at`, `format`, `ticker`, `campaign`, `hook`, `angle`, `funnel`. Muse sets `published`, `skipped` and `changes`, fills `published_url`, and writes `reports/`. Muse only reads `posts/`, with one exception: when Adi asks, Muse saves photos he approved into `posts/<id>/assets/`.
 - **Claude** sets `needs_assets`, `in_production` and `ready`, and writes everything in `posts/<id>/` except `assets/`.
-- **Adi** can change anything. Photos go into `posts/<id>/assets/`, by GitHub upload or by attaching them in a Claude chat (Claude commits them).
+- **Adi** can change anything. Photos go into `posts/<id>/assets/` and logos into `logos/`: through Muse, by GitHub upload, or by attaching them in a Claude chat (Claude commits them).
 - Re-read `calendar.yaml` right before writing, change only your own fields, and keep it valid YAML. If a write is rejected because the file changed in the meantime, re-read and retry.
 - Commit messages: `<who>: <id or scope> <what>`, for example `muse: plan week 2027-W02` or `claude: 2026-12-29-carousel-nvda ready`.
 
@@ -76,7 +77,13 @@ posts/<id>/          everything for one post
 | ad-reel | 1080x1920; about 15 to 20 s feature showcase | paid promotion | usually nothing |
 
 - **ad-reel is never posted organically.** Any paid campaign (budget, targeting, markets, dates) needs Adi's explicit approval.
-- Photos and logos always come from Adi. Nobody generates or redraws a company logo.
+
+## Photos and logos
+
+- Every slide has its own photo; no photo is used twice. Claude lists what each one should show in `assets-needed.md`, with an image-generator prompt and stock search words.
+- Sources: Adi's own photos, free stock (Unsplash, Pexels), or images generated from those prompts (for example by Muse, when Adi asks). Adi sees every photo before it goes into `assets/`.
+- Spec: vertical 4:5 or taller, at least 1080 px wide, subject in the upper half, dark empty lower third, no text, no logos, no recognizable people. Never photos of public figures taken from the web.
+- Logos are always the official file, transparent background, colored version. Nobody generates or redraws a logo.
 
 ## Content rules (all formats)
 
