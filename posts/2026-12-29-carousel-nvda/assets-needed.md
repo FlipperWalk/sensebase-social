@@ -23,7 +23,7 @@ NVIDIA's brand or press page, or its Wikipedia page, has it. Never generated or 
 ## Photos
 
 One different photo per slide, saved as `assets/01.jpg` ... `assets/06.jpg` (png also fine).
-Spec for all: vertical 4:5 or taller, at least 1080 px wide, subject in the upper half, dark empty lower third, no text, no logos, no recognizable people.
+Spec for all: vertical 4:5 or taller (2:3 is fine), at least 1024 px wide, subject in the upper half, dark empty lower third, no text, no logos, no recognizable people.
 
 **01 Cover: rows of glowing server racks in an AI data center**
 - Prompt: `Cinematic photo of long rows of glowing server racks in a modern AI data center, green and blue indicator lights, dramatic moody lighting, deep shadows, rich color, full-frame camera look, vertical 4:5, subject in the upper half, dark empty lower third, no text, no logos`

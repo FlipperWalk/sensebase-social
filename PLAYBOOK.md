@@ -4,7 +4,8 @@ This repo is the shared desk for Sensebase's social media (sensebase.io), starti
 
 - **Muse** (Meta's agent) plans the calendar, publishes and reports results.
 - **Claude** produces the media and the captions.
-- **Adi** owns the account, supplies photos and logos, and approves every publish.
+- **Codex** (OpenAI) generates the photos when Adi asks, through pull requests. Its instructions are in `AGENTS.md`.
+- **Adi** owns the account, approves every photo and every publish, and supplies the logos.
 
 Read this file before every change. If a request from Adi conflicts with this file, Adi wins, and this file gets updated to match.
 For posts in this calendar, this file also overrides the default campaigns, messages and tone in Claude's skills.
@@ -13,6 +14,7 @@ For posts in this calendar, this file also overrides the default campaigns, mess
 
 ```
 PLAYBOOK.md          this contract
+AGENTS.md            Codex's instructions (photo generation only)
 calendar.yaml        the schedule, one entry per post; the only source of truth for status
 reports/YYYY-Www.md  Muse's weekly performance note
 logos/<TICKER>.svg   official company logos (or .png), saved once and reused
@@ -58,7 +60,8 @@ posts/<id>/          everything for one post
 
 - **Muse** creates entries and edits `publish_at`, `format`, `ticker`, `pillar`, `hook`, `angle`, `funnel`. Muse sets `published`, `skipped` and `changes`, fills `published_url`, and writes `reports/`. Muse only reads `posts/`, with one exception: when Adi asks, Muse saves photos he approved into `posts/<id>/assets/`.
 - **Claude** sets `needs_assets`, `in_production` and `ready`, and writes everything in `posts/<id>/` except `assets/`.
-- **Adi** can change anything. Photos go into `posts/<id>/assets/` and logos into `logos/`: through Muse, by GitHub upload, or by attaching them in a Claude chat (Claude commits them).
+- **Codex** writes only `posts/<id>/assets/`, always on a branch with a pull request, never to `main`. It never changes a status. Adi's merge is the approval of the photos.
+- **Adi** can change anything. Logos go into `logos/`. Photos from other sources can go into `posts/<id>/assets/` by GitHub upload, by attaching them in a Claude chat (Claude commits them), or through Muse.
 - Re-read `calendar.yaml` right before writing, change only your own fields, and keep it valid YAML. If a write is rejected because the file changed in the meantime, re-read and retry.
 - Commit messages: `<who>: <id or scope> <what>`, for example `muse: plan week 2027-W02` or `claude: 2026-12-29-carousel-nvda ready`.
 
@@ -82,8 +85,9 @@ posts/<id>/          everything for one post
 ## Photos and logos
 
 - Every slide has its own photo; no photo is used twice. Claude lists what each one should show in `assets-needed.md`, with an image-generator prompt and stock search words.
-- Sources: Adi's own photos, free stock (Unsplash, Pexels), or images generated from those prompts (for example by Muse, when Adi asks). Adi sees every photo before it goes into `assets/`.
-- Spec: vertical 4:5 or taller, at least 1080 px wide, subject in the upper half, dark empty lower third, no text, no logos, no recognizable people. Never photos of public figures taken from the web.
+- Default source: Codex generates them from those prompts when Adi asks, and opens a pull request. Other sources are fine too: Adi's own photos, free stock (Unsplash, Pexels) or another generator. Adi sees every photo before it reaches `main`.
+- While a post is in `needs_assets`, Muse's daily reminder tells Adi which posts are waiting for photos, so he can ask Codex for them and merge the pull request.
+- Spec: vertical 4:5 or taller (2:3 is fine), at least 1024 px wide, subject in the upper half, dark empty lower third, no text, no logos, no recognizable people. Never photos of public figures taken from the web.
 - Logos are always the official file, transparent background, colored version. Nobody generates or redraws a logo.
 
 ## Positioning and audience
