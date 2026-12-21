@@ -9,9 +9,9 @@ Needed by **Friday 2026-12-25** (ready deadline is 2026-12-27 19:00).
 | 01 | Cover | GREAT COMPANY. AT WHAT PRICE? / What NVIDIA's valuation already assumes / Valuation scenarios, $NVDA |
 | 02 | The business | Data center revenue (latest quarter), growth year over year, gross margin |
 | 03 | What you pay | Share price, market cap, forward P/E |
-| 04 | Bear. Base. Bull. | Three scenarios: earnings estimate x multiple, and what each implies |
+| 04 | Bear. Base. Bull. | Three scenarios: earnings estimate x multiple, what each implies, and what would have to go wrong for the bear case |
 | 05 | The point | Same company. Three different stocks. Your assumptions decide, not the business. |
-| 06 | Call to action | Build your own valuation on Sensebase. 7-day free trial, no credit card required. |
+| 06 | Closing question | Which assumptions are you paying for? Soft pointer: explore the numbers calmly on Sensebase. |
 
 The calendar hook ("You can be right about the company. And wrong about the stock.") opens the caption.
 
@@ -45,6 +45,6 @@ Spec for all: vertical 4:5 or taller, at least 1080 px wide, subject in the uppe
 - Prompt: `Cinematic photo of hands writing in a notebook next to a laptop showing blurred financial charts, desk lamp at night, dramatic moody lighting, deep shadows, rich color, full-frame camera look, vertical 4:5, subject in the upper half, dark empty lower third, no readable text, no logos, no face`
 - Stock search: investor desk night, notebook laptop charts
 
-**06 Call to action: a calm workspace at dawn**
+**06 Closing question: a calm workspace at dawn**
 - Prompt: `Cinematic photo of a laptop on a wooden desk by a large window at dawn, city skyline softly lit, coffee cup, calm focused mood, dramatic moody lighting, deep shadows, rich color, full-frame camera look, vertical 4:5, subject in the upper half, dark empty lower third, no readable text, no logos`
 - Stock search: laptop window dawn, workspace morning
