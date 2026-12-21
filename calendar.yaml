@@ -1,0 +1,4 @@
+# Sensebase Instagram calendar. Schema and rules: PLAYBOOK.md
+# One entry per post under `posts:`, oldest first. Keep this file valid YAML.
+timezone: Asia/Jerusalem
+posts: []
