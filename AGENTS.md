@@ -8,8 +8,8 @@ Read `PLAYBOOK.md` for context, especially "Photos and logos" and "Who edits wha
 
 For example "צור תמונות לפוסטים שמחכים" or "create the pending photos".
 
-1. Read `calendar.yaml` and take every entry with `status: needs_assets`.
-2. For each one, read `posts/<id>/assets-needed.md`, where `<id>` is the entry's `id`. Its "Photos" section lists one photo per slide: what it shows, a prompt and the spec.
+1. **One post per run.** Read `calendar.yaml`. Among the entries with `status: needs_assets`, pick the one with the earliest `publish_at` that still misses photos or its logo and has no open pull request `Assets: <id>` (if you can't see pull requests, treat an existing branch `images/<id>` as an open one). Work on that post only, even if others are waiting; they get their turn in later runs. If Adi names a specific post, do that one instead.
+2. Read `posts/<id>/assets-needed.md`, where `<id>` is the entry's `id`. Its "Photos" section lists one photo per slide: what it shows, a prompt and the spec.
 3. Skip any slide whose photo already exists in `posts/<id>/assets/` (`01.jpg`, `01.png` ...), unless Adi asks you to redo it.
 4. Generate each missing photo from its prompt with your image generation skill. Vertical (1024x1536 or 4:5), photographic, no text, no logos, no recognizable people. Keep one color palette and one lighting style across all the photos of a post, so they read as one series.
 5. Save each one as a JPEG (quality about 90; convert if your tool returns PNG) at `posts/<id>/assets/01.jpg`, `02.jpg` ..., numbered by slide. Nothing else goes in that folder.
@@ -18,7 +18,7 @@ For example "צור תמונות לפוסטים שמחכים" or "create the pen
    - The full-color primary version on a transparent background. SVG if available; otherwise a PNG at least 512 px wide.
    - Save the file exactly as downloaded. Never generate, draw, trace, recolor, crop or otherwise edit a logo. If you can't find an official file that meets this, add none and say so.
    - Never replace or change a logo that already exists in `logos/`.
-7. Work on a new branch `images/<id>` (or `images/<date>` for several posts), commit with the message `codex: <id> photos and logo` (or `photos` when there is no logo), and open a pull request titled `Assets: <id>`. In the description, list each photo with its slide title, and each logo with the exact URL it came from. **Never push to `main`.** Adi reviews everything in the pull request and approves it by merging.
+7. Work on a new branch `images/<id>`, commit with the message `codex: <id> photos and logo` (or `photos` when there is no logo), and open a pull request titled `Assets: <id>`. In the description, list each photo with its slide title, and each logo with the exact URL it came from. **Never push to `main`.** Adi reviews everything in the pull request and approves it by merging.
 
 ## Never
 
@@ -29,4 +29,4 @@ For example "צור תמונות לפוסטים שמחכים" or "create the pen
 
 ## If something is unclear
 
-If a post has no `assets-needed.md`, or the file has no "Photos" section, make no images for that post and say so in the pull request description, or in your reply if there is nothing to open. A missing logo for a post you skipped is still worth adding.
+If the post has no `assets-needed.md`, or the file has no "Photos" section, make no images for it and say so in your reply. If no post is waiting, do nothing and say so.
