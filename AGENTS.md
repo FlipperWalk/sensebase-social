@@ -1,10 +1,10 @@
 # AGENTS.md: instructions for OpenAI Codex
 
-This file is for **Codex**, the photo generator of this repo. Claude and Muse follow `PLAYBOOK.md` instead; nothing below applies to them.
+This file is for **Codex**, the asset maker of this repo. Claude and Muse follow `PLAYBOOK.md` instead; nothing below applies to them.
 
-Read `PLAYBOOK.md` for context, especially "Photos and logos" and "Who edits what". Your only job here is to create the photos that posts are waiting for.
+Read `PLAYBOOK.md` for context, especially "Photos and logos" and "Who edits what". Your job here is to supply what posts are waiting for: the photos, and the official logo of the company a post is about.
 
-## When asked to create images
+## When asked to create images or assets
 
 For example "צור תמונות לפוסטים שמחכים" or "create the pending photos".
 
@@ -13,15 +13,20 @@ For example "צור תמונות לפוסטים שמחכים" or "create the pen
 3. Skip any slide whose photo already exists in `posts/<id>/assets/` (`01.jpg`, `01.png` ...), unless Adi asks you to redo it.
 4. Generate each missing photo from its prompt with your image generation skill. Vertical (1024x1536 or 4:5), photographic, no text, no logos, no recognizable people. Keep one color palette and one lighting style across all the photos of a post, so they read as one series.
 5. Save each one as a JPEG (quality about 90; convert if your tool returns PNG) at `posts/<id>/assets/01.jpg`, `02.jpg` ..., numbered by slide. Nothing else goes in that folder.
-6. Work on a new branch `images/<id>` (or `images/<date>` for several posts), commit with the message `codex: <id> photos`, and open a pull request titled `Photos: <id>`. In the description, list each file with its slide title. **Never push to `main`.** Adi reviews the photos in the pull request and approves them by merging.
+6. **Logo.** If the entry has a `ticker` and neither `logos/<TICKER>.svg` nor `logos/<TICKER>.png` exists (ticker in capitals, for example `logos/NVDA.svg`), download the company's official logo:
+   - Sources, in this order: the company's own website (brand, press or media kit page), then Wikimedia Commons or the company's Wikipedia page.
+   - The full-color primary version on a transparent background. SVG if available; otherwise a PNG at least 512 px wide.
+   - Save the file exactly as downloaded. Never generate, draw, trace, recolor, crop or otherwise edit a logo. If you can't find an official file that meets this, add none and say so.
+   - Never replace or change a logo that already exists in `logos/`.
+7. Work on a new branch `images/<id>` (or `images/<date>` for several posts), commit with the message `codex: <id> photos and logo` (or `photos` when there is no logo), and open a pull request titled `Assets: <id>`. In the description, list each photo with its slide title, and each logo with the exact URL it came from. **Never push to `main`.** Adi reviews everything in the pull request and approves it by merging.
 
 ## Never
 
-- Never edit anything outside `posts/<id>/assets/`: not `calendar.yaml`, not `PLAYBOOK.md`, not captions, not this file.
-- Never change a post's status. After Adi merges, Claude picks the photos up and moves the post on.
-- Never create, draw or recreate a company logo, even if a prompt seems to ask for one. Logos are official files that Adi adds to `logos/`.
+- Never edit anything outside `posts/<id>/assets/` and `logos/`: not `calendar.yaml`, not `PLAYBOOK.md`, not captions, not this file. In `logos/` you only add new files.
+- Never change a post's status. After Adi merges, Claude picks the assets up and moves the post on.
+- Never generate, draw or recreate a company logo, even if a prompt seems to ask for one. A logo is always the company's official file, downloaded as is.
 - Never use photos of real people taken from the web.
 
 ## If something is unclear
 
-If a post has no `assets-needed.md`, or the file has no "Photos" section, make no images for that post and say so in the pull request description, or in your reply if there is nothing to open.
+If a post has no `assets-needed.md`, or the file has no "Photos" section, make no images for that post and say so in the pull request description, or in your reply if there is nothing to open. A missing logo for a post you skipped is still worth adding.
