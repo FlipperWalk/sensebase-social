@@ -3,13 +3,13 @@
 timezone: Asia/Jerusalem
 posts:
   - id: 2026-12-29-carousel-nvda
-    publish_at: 2026-12-29T19:00+02:00
+    publish_at: 2026-12-23T19:00+02:00
     format: carousel
     ticker: NVDA
     pillar: valuation
     hook: "You can be right about the company. And wrong about the stock."
     angle: "Strong data center growth; how much of it is already in the price? Valuation scenarios on Sensebase, with assumptions stated."
     funnel: awareness
-    status: needs_assets
-    notes: "Process test post: one carousel only, run the full pipeline before planning more. Needs from Adi: a different photo for every slide, plus the NVIDIA logo, in posts/2026-12-29-carousel-nvda/assets/. Must be ready 48h before publish_at (by 2026-12-27T19:00+02:00)."
+    status: in_production
+    notes: "Moved up to 2026-12-23 at Adi's request; the 48h ready rule is waived for this post. Process test post: one carousel only, run the full pipeline before planning more. Needs from Adi: a different photo for every slide, plus the NVIDIA logo, in posts/2026-12-29-carousel-nvda/assets/. Must be ready 48h before publish_at (by 2026-12-27T19:00+02:00)."
     published_url: ""
