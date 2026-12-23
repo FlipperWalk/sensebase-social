@@ -18,6 +18,7 @@ AGENTS.md            Codex's instructions (photos and logos only)
 calendar.yaml        the schedule, one entry per post; the only source of truth for status
 reports/YYYY-Www.md  Muse's weekly performance note
 logos/<TICKER>.svg   official company logos (or .png), saved once and reused
+tools/logo_fit.py    trims a logo's empty margins into a render copy, so it fills the cover badge
 posts/<id>/          everything for one post
   assets/            photos for this post, named by slide number: 01.jpg, 02.jpg ...
   assets-needed.md   slide plan and photo list (written by Claude with status needs_assets)
@@ -90,6 +91,7 @@ posts/<id>/          everything for one post
 - While a post is in `needs_assets`, Muse's daily reminder tells Adi which posts are waiting for photos, so he can ask Codex for them and merge the pull request.
 - Spec: vertical 4:5 or taller (2:3 is fine), at least 1024 px wide, subject in the upper half, dark empty lower third, no text, no logos, no recognizable people. Never photos of public figures taken from the web.
 - Logos are always the company's official file: full color, transparent background, SVG or a PNG at least 512 px wide. When a post's logo is missing from `logos/`, Codex downloads it from the company's site (or Wikimedia Commons) in the same pull request as the photos, with the source URL. Nobody generates, redraws or edits a logo.
+- **On the cover the logo must fill its badge.** Official files often sit on a wide empty canvas, which makes the logo look tiny in the white circle. Claude never renders a logo file directly: it first runs `python3 tools/logo_fit.py logos/<TICKER>.svg <work dir>`, which trims the empty margins into a render copy, and uses that copy as the badge. The file in `logos/` stays exactly as downloaded.
 
 ## Positioning and audience
 
