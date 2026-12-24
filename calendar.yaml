@@ -13,6 +13,61 @@ posts:
     status: published
     notes: "Moved up to 2026-12-23 at Adi's request; the 48h ready rule is waived for this post. Process test post: one carousel only, run the full pipeline before planning more. Needs from Adi: a different photo for every slide, plus the NVIDIA logo, in posts/2026-12-29-carousel-nvda/assets/. Must be ready 48h before publish_at (by 2026-12-27T19:00+02:00)."
     published_url: "https://www.instagram.com/p/DhTG8DdiaBu/"
+  - id: 2026-12-27-post-research-question
+    publish_at: 2026-12-27T19:00+02:00
+    format: post
+    ticker: ""
+    pillar: psychology
+    hook: "The best research question is not always: will it go up?"
+    angle: "A calmer starting point: what does this business earn, why do customers stay, and what would have to be true for today's price to make sense? One question to end."
+    funnel: awareness
+    status: planned
+    notes: "Needs one photo. Must be ready 24h before publish_at (by 2026-12-26T19:00+02:00)."
+    published_url: ""
+  - id: 2026-12-28-carousel-cost
+    publish_at: 2026-12-28T19:00+02:00
+    format: carousel
+    ticker: COST
+    pillar: moats
+    hook: "Loyalty you can measure in renewals."
+    angle: "A membership moat in plain language: when customers pay to come back, renewal behavior says more than a slogan. Separate business quality from the price paid, and ask what could weaken it."
+    funnel: awareness
+    status: planned
+    notes: "Needs a different photo for every slide, plus the official Costco logo. Must be ready 24h before publish_at (by 2026-12-27T19:00+02:00)."
+    published_url: ""
+  - id: 2026-12-29-carousel-dilution
+    publish_at: 2026-12-29T19:00+02:00
+    format: carousel
+    ticker: ""
+    pillar: red-flags
+    hook: "Growth per company is not growth per share."
+    angle: "Dilution for beginners: revenue can grow while each share claims a smaller slice. Which lines to compare, share count over time against revenue and cash flow, before trusting a growth story. No numbers without a checked source."
+    funnel: awareness
+    status: planned
+    notes: "Needs a different photo for every slide. Must be ready 24h before publish_at (by 2026-12-28T19:00+02:00)."
+    published_url: ""
+  - id: 2026-12-30-reel-avgo
+    publish_at: 2026-12-30T19:00+02:00
+    format: reel
+    ticker: AVGO
+    pillar: value-chain
+    hook: "The AI buildout has more than one toll road."
+    angle: "Picks and shovels beyond the headline chip: where Broadcom sits in custom silicon and networking, why infrastructure suppliers can capture value, and the other side, including customer concentration. Research screencast inside Sensebase, assumptions stated."
+    funnel: consideration
+    status: planned
+    notes: "Needs the official Broadcom logo and 2 or 3 vertical photos. Must be ready 24h before publish_at (by 2026-12-29T19:00+02:00)."
+    published_url: ""
+  - id: 2027-01-02-carousel-valuation-trap
+    publish_at: 2027-01-02T19:00+02:00
+    format: carousel
+    ticker: ""
+    pillar: valuation
+    hook: "A low multiple can be a warning, not a gift."
+    angle: "Why cheap can be a trap: a low multiple next to shrinking cash flow or a weakening moat is the market pricing in decline. Compare multiple, growth, margins and cash conversion before calling anything undervalued. Gentle pointer to Sensebase scenarios."
+    funnel: consideration
+    status: planned
+    notes: "Needs a different photo for every slide. Must be ready 24h before publish_at (by 2027-01-01T19:00+02:00)."
+    published_url: ""
   - id: 2027-01-04-carousel-msft
     publish_at: 2027-01-04T19:00+02:00
     format: carousel
