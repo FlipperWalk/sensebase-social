@@ -68,9 +68,11 @@ posts/<id>/          everything for one post
 
 ## Timing
 
-- Plan at least 7 days ahead, 10 for reels. Photos and screen captures take time.
-- **Pace: one post per day at each step.** Each day Claude writes the photo list for at most one `planned` post and produces at most one post whose assets are in; Codex prepares the assets of one post per run. Everyone works in `publish_at` order, earliest first. A post therefore needs about two working days from `planned` to `ready`, so with more than 5 posts a week, plan further ahead.
-- A post must be `ready` at least 48 hours before `publish_at`. If it is not ready 24 hours before, Muse tells Adi and moves the date. Nothing incomplete gets published.
+- **Weekly rhythm.** Every Thursday at 10:00 Muse plans the coming week, Sunday to Saturday. Every week has posts: no empty weeks. At most one post per day.
+- **Order inside the week.** Lighter formats (single posts and carousels) early in the week. Reels on Wednesday or later: they are produced only with Adi at his computer, so they need the most time.
+- **Pace: one post per day at each step.** Each day Claude writes the photo list for at most one `planned` post and produces at most one post whose assets are in; Codex prepares the assets of one post per run. Everyone works in `publish_at` order, earliest first.
+- **The chain for Sunday's post:** Thursday 10:00 Muse plans; Thursday 12:11 Claude writes the photo list; Thursday 14:00 Codex opens the assets pull request; Adi merges it the same day; Friday 12:11 Claude produces the post. Each following day moves the next post along the same chain, one day later.
+- A post must be `ready` at least 24 hours before `publish_at`. If it is not ready 12 hours before, Muse tells Adi and moves the date. Nothing incomplete gets published.
 - Publish on the day, from this repo. Do not pre-schedule inside Instagram: scheduled posts there cannot be edited or cancelled through Muse's connector, and this repo must stay the truth.
 
 ## Formats
