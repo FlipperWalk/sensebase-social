@@ -13,3 +13,58 @@ posts:
     status: published
     notes: "Moved up to 2026-12-23 at Adi's request; the 48h ready rule is waived for this post. Process test post: one carousel only, run the full pipeline before planning more. Needs from Adi: a different photo for every slide, plus the NVIDIA logo, in posts/2026-12-29-carousel-nvda/assets/. Must be ready 48h before publish_at (by 2026-12-27T19:00+02:00)."
     published_url: "https://www.instagram.com/p/DhTG8DdiaBu/"
+  - id: 2027-01-04-carousel-msft
+    publish_at: 2027-01-04T19:00+02:00
+    format: carousel
+    ticker: MSFT
+    pillar: moats
+    hook: "The strongest moat is the one customers barely notice."
+    angle: "Switching costs in plain language: when a product sits inside daily workflows, leaving means retraining people and rebuilding routines. Separate durability from price, and ask what could weaken it."
+    funnel: awareness
+    status: planned
+    notes: "Needs a different photo for every slide, plus the official Microsoft logo. Must be ready 48h before publish_at (by 2027-01-02T19:00+02:00)."
+    published_url: ""
+  - id: 2027-01-05-carousel-cash-conversion
+    publish_at: 2027-01-05T19:00+02:00
+    format: carousel
+    ticker: ""
+    pillar: red-flags
+    hook: "Profit is an opinion. Cash is harder to argue with."
+    angle: "Cash conversion for beginners: why reported profit and operating cash flow can tell different stories, and which lines to compare before trusting a growth story. No single company, no numbers without a checked source."
+    funnel: awareness
+    status: planned
+    notes: "Needs a different photo for every slide. Must be ready 48h before publish_at (by 2027-01-03T19:00+02:00)."
+    published_url: ""
+  - id: 2027-01-06-reel-asml
+    publish_at: 2027-01-06T19:00+02:00
+    format: reel
+    ticker: ASML
+    pillar: value-chain
+    hook: "Everyone watches the chip. Fewer watch the machine that makes it possible."
+    angle: "Picks and shovels in the AI buildout: where ASML sits in the chain, why a bottleneck can capture value, and the other side of the thesis, including customer concentration and cycle risk. Research screencast inside Sensebase, assumptions stated."
+    funnel: consideration
+    status: planned
+    notes: "Needs the official ASML logo and 2 or 3 vertical photos. Must be ready 48h before publish_at (by 2027-01-04T19:00+02:00)."
+    published_url: ""
+  - id: 2027-01-07-post-doing-nothing
+    publish_at: 2027-01-07T19:00+02:00
+    format: post
+    ticker: ""
+    pillar: psychology
+    hook: "Doing nothing is also a decision."
+    angle: "Patience as process: write down what would change your mind before the headline arrives, then review the thesis instead of reacting to the price. One calm question to end."
+    funnel: awareness
+    status: planned
+    notes: "Needs one photo. Must be ready 48h before publish_at (by 2027-01-05T19:00+02:00)."
+    published_url: ""
+  - id: 2027-01-08-carousel-googl
+    publish_at: 2027-01-08T19:00+02:00
+    format: carousel
+    ticker: GOOGL
+    pillar: valuation
+    hook: "Cheap compared with what?"
+    angle: "A multiple means little on its own. Put it next to growth, margins and cash conversion, ask what expectations are already in the price, and show valuation scenarios on Sensebase with assumptions stated. Gentle pointer to the 7-day free trial, no credit card required."
+    funnel: consideration
+    status: planned
+    notes: "Needs a different photo for every slide, plus the official Alphabet/Google logo. Must be ready 48h before publish_at (by 2027-01-06T19:00+02:00)."
+    published_url: ""
