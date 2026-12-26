@@ -32,7 +32,7 @@ posts:
     hook: "Loyalty you can measure in renewals."
     angle: "A membership moat in plain language: when customers pay to come back, renewal behavior says more than a slogan. Separate business quality from the price paid, and ask what could weaken it."
     funnel: awareness
-    status: needs_assets
+    status: ready
     notes: "Needs a different photo for every slide, plus the official Costco logo. Must be ready 24h before publish_at (by 2026-12-27T19:00+02:00)."
     published_url: ""
   - id: 2026-12-29-carousel-dilution
