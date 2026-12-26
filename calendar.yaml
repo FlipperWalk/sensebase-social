@@ -43,7 +43,7 @@ posts:
     hook: "Growth per company is not growth per share."
     angle: "Dilution for beginners: revenue can grow while each share claims a smaller slice. Which lines to compare, share count over time against revenue and cash flow, before trusting a growth story. No numbers without a checked source."
     funnel: awareness
-    status: planned
+    status: needs_assets
     notes: "Needs a different photo for every slide. Must be ready 24h before publish_at (by 2026-12-28T19:00+02:00)."
     published_url: ""
   - id: 2026-12-30-reel-avgo
