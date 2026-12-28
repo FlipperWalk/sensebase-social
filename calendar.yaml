@@ -65,7 +65,7 @@ posts:
     hook: "A low multiple can be a warning, not a gift."
     angle: "Why cheap can be a trap: a low multiple next to shrinking cash flow or a weakening moat is the market pricing in decline. Compare multiple, growth, margins and cash conversion before calling anything undervalued. Gentle pointer to Sensebase scenarios."
     funnel: consideration
-    status: planned
+    status: needs_assets
     notes: "Needs a different photo for every slide. Must be ready 24h before publish_at (by 2027-01-01T19:00+02:00)."
     published_url: ""
   - id: 2027-01-04-carousel-msft
