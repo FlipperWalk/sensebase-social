@@ -4,7 +4,9 @@ Produced on Monday 2026-12-28 in a live session with Adi: research screencast in
 
 Question: "Beyond the chip: who collects the toll?" Answer: "Broadcom does. From very few drivers." (AI is 63% of quarterly revenue, from a handful of big customers: the strength and the risk.)
 
-The cover uses a copy of `logos/AVGO.svg`, trimmed with `tools/logo_fit.py`, with its dark lettering recolored white for the dark cover (the file in `logos/` is unchanged). Music is original (composed for this reel); do not add Instagram music.
+The cover uses a copy of `logos/AVGO.svg`, trimmed with `tools/logo_fit.py`, with its dark lettering recolored white for the dark cover (the file in `logos/` is unchanged). Music is original (composed for this reel) and already mixed in; do not add Instagram music.
+
+Reel: 126 s, 1080x1920, 30 fps, -14 LUFS, captions burned in. Narration: ElevenLabs eleven_v4, voice "Adam - Authentic & Engaging Conversationalist", take 1 of 2, every line at natural speed.
 
 ## Figures and sources
 
