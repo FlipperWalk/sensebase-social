@@ -76,7 +76,7 @@ posts:
     hook: "The strongest moat is the one customers barely notice."
     angle: "Switching costs in plain language: when a product sits inside daily workflows, leaving means retraining people and rebuilding routines. Separate durability from price, and ask what could weaken it."
     funnel: awareness
-    status: in_production
+    status: ready
     notes: "Needs a different photo for every slide, plus the official Microsoft logo. Must be ready 48h before publish_at (by 2027-01-02T19:00+02:00)."
     published_url: ""
   - id: 2027-01-05-carousel-cash-conversion
