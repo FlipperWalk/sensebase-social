@@ -98,7 +98,7 @@ posts:
     hook: "Everyone watches the chip. Fewer watch the machine that makes it possible."
     angle: "Picks and shovels in the AI buildout: where ASML sits in the chain, why a bottleneck can capture value, and the other side of the thesis, including customer concentration and cycle risk. Research screencast inside Sensebase, assumptions stated."
     funnel: consideration
-    status: planned
+    status: needs_assets
     notes: "Needs the official ASML logo and 2 or 3 vertical photos. Must be ready 48h before publish_at (by 2027-01-04T19:00+02:00)."
     published_url: ""
   - id: 2027-01-07-post-doing-nothing
