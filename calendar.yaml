@@ -87,7 +87,7 @@ posts:
     hook: "Profit is an opinion. Cash is harder to argue with."
     angle: "Cash conversion for beginners: why reported profit and operating cash flow can tell different stories, and which lines to compare before trusting a growth story. No single company, no numbers without a checked source."
     funnel: awareness
-    status: in_production
+    status: needs_assets
     notes: "Needs a different photo for every slide. Must be ready 48h before publish_at (by 2027-01-03T19:00+02:00)."
     published_url: ""
   - id: 2027-01-06-reel-asml

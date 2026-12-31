@@ -1,6 +1,8 @@
 # Assets needed: 2027-01-05-carousel-cash-conversion
 
-Needed by **Wednesday 2026-12-30**, merged before Thursday 2026-12-31 12:11 when Claude produces it (ready deadline is 2027-01-03 19:00, 48 hours before publish_at).
+> **Redo needed (checked 2026-12-31 12:11):** five of the seven photos merged in PR #9 are corrupt and cannot be opened as images: `02.jpg`, `03.jpg`, `05.jpg`, `06.jpg`, `07.jpg` (no JPEG header, truncated data, about 300 KB each). `01.jpg` and `04.jpg` are fine and stay. Please regenerate slides 02, 03, 05, 06 and 07 from the prompts below and replace those five files. Production moves to the next 12:11 run after the fix is on `main`.
+
+Needed by **Thursday 2026-12-31** (replacements for 02, 03, 05, 06, 07), merged before Friday 2027-01-01 12:11 when Claude produces it (ready deadline is 2027-01-03 19:00, 48 hours before publish_at). First requested for Wednesday 2026-12-30.
 
 ## Slide plan (copy direction; this post names no company, and any number is either a real figure from a checked source with an "as of" date, or a round hypothetical clearly labeled "Illustration")
 
